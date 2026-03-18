@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>유량-양정 성능곡선</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <main>
+      <section class="input-section">
+        <div class="table-scroll">
+          <table class="data-table" id="curvesTable">
+            <tbody id="pointsContainer"></tbody>
+          </table>
+        </div>
+        <button type="button" id="resetData" class="btn btn-secondary">데이터 초기화</button>
+      </section>
+
+      <section class="chart-section">
+        <div class="chart-wrapper">
+          <canvas id="performanceChart"></canvas>
+        </div>
+        <div class="chart-buttons">
+          <button type="button" id="generateChart" class="btn btn-primary">그래프 생성</button>
+          <button type="button" id="downloadPng" class="btn btn-primary">PNG 다운로드</button>
+          <div class="chart-export-size">
+            <label for="exportWidthCm">저장 크기 (cm):</label>
+            <input type="number" id="exportWidthCm" value="15" min="5" max="50" step="0.5" title="가로"> ×
+            <input type="number" id="exportHeightCm" value="10" min="5" max="50" step="0.5" title="세로"> cm
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>designed by D.I.Kim</footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
